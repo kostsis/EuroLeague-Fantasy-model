@@ -1,0 +1,365 @@
+fantasy_id,first_name,last_name,team_abbr,team_name,pos,pos_raw,credits,avg_fpts,p_play_game,popularity,is_injured,started_from_bench
+3766,Sasha,Vezenkov,OLY,Olympiacos Piraeus,F,"{""id"": 29, ""name"": ""Forward""}",20.1,25.74,1,0.52,False,False
+3795,TJ,Shorts,VBC,Valencia Basket,G,"{""id"": 28, ""name"": ""Guard""}",17.1,21.37,1,0.163,False,False
+3903,Elijah,Bryant,HTA,Hapoel IBI Tel Aviv,G,"{""id"": 28, ""name"": ""Guard""}",17.0,20.95,1,0.068,False,False
+11549,Jonas,Valanciunas,ZAL,Zalgiris Kaunas,C,"{""id"": 30, ""name"": ""Center""}",16.6,20.04,1,0.113,False,False
+3834,Nadir,Hifi,PBB,Paris Basketball,G,"{""id"": 28, ""name"": ""Guard""}",16.6,21.22,1,0.195,False,False
+4233,Mfiondu,Kabengele,DUB,Dubai Basketball,C,"{""id"": 30, ""name"": ""Center""}",15.9,19.01,1,0.069,False,False
+3768,Mathias,Lessort,PAO,Panathinaikos AKTOR Athens,C,"{""id"": 30, ""name"": ""Center""}",15.3,18.7,1,0.09,False,True
+3791,Carlik,Jones,PAR,Partizan Mozzart Bet Belgrade,G,"{""id"": 28, ""name"": ""Guard""}",15.3,18.51,1,0.214,False,False
+3843,Moses,Wright,MIL,Armani Olimpia Milan,C,"{""id"": 30, ""name"": ""Center""}",15.1,17.31,1,0.138,False,False
+3805,Kendrick,Nunn,PAO,Panathinaikos AKTOR Athens,G,"{""id"": 28, ""name"": ""Guard""}",14.9,18.98,1,0.149,False,True
+3765,Mike,James,EFS,Anadolu Efes Istanbul,G,"{""id"": 28, ""name"": ""Guard""}",14.6,14.1,0,0.004,True,False
+3769,Walter,Tavares,RMB,Real Madrid,C,"{""id"": 30, ""name"": ""Center""}",14.5,15.59,1,0.025,False,False
+11487,Dario,Saric,EFS,Anadolu Efes Istanbul,F,"{""id"": 29, ""name"": ""Forward""}",14.5,15.69,1,0.049,False,False
+7201,Dwayne,Bacon,DUB,Dubai Basketball,F,"{""id"": 29, ""name"": ""Forward""}",14.4,18.36,1,0.101,False,False
+3770,Chima,Moneke,CZV,Crvena Zvezda Meridianbet Belgrade,F,"{""id"": 29, ""name"": ""Forward""}",14.1,13.98,1,0.031,False,False
+3793,Jordan,Nwora,CZV,Crvena Zvezda Meridianbet Belgrade,F,"{""id"": 29, ""name"": ""Forward""}",14.0,16.01,1,0.103,False,False
+4252,Jean,Montero,OLY,Olympiacos Piraeus,G,"{""id"": 28, ""name"": ""Guard""}",13.9,22.23,0,0.03,True,False
+3850,Theo,Maledon,RMB,Real Madrid,G,"{""id"": 28, ""name"": ""Guard""}",13.9,22.03,1,0.305,False,False
+7221,Azuolas,Tubelis,ZAL,Zalgiris Kaunas,F,"{""id"": 29, ""name"": ""Forward""}",13.5,17.73,1,0.221,False,False
+3771,Wade,Baldwin,FBT,Fenerbahce Tarfin Istanbul,G,"{""id"": 28, ""name"": ""Guard""}",13.3,13.7,1,0.018,False,True
+3794,Kevin,Punter,BAR,FC Barcelona,G,"{""id"": 28, ""name"": ""Guard""}",13.3,15.99,0,0.02,True,False
+3857,Dan,Oturu,HTA,Hapoel IBI Tel Aviv,C,"{""id"": 30, ""name"": ""Center""}",13.3,13.99,1,0.031,False,True
+8567,Talen,Horton-Tucker,FBT,Fenerbahce Tarfin Istanbul,G,"{""id"": 28, ""name"": ""Guard""}",13.2,14.87,1,0.081,False,False
+3772,Facundo,Campazzo,RMB,Real Madrid,G,"{""id"": 28, ""name"": ""Guard""}",13.1,14.32,0,0.009,True,False
+3887,Sylvain,Francisco,PAO,Panathinaikos AKTOR Athens,G,"{""id"": 28, ""name"": ""Guard""}",13.0,13.05,1,0.061,False,False
+3775,Shavon,Shields,FBT,Fenerbahce Tarfin Istanbul,F,"{""id"": 29, ""name"": ""Forward""}",12.8,14.26,1,0.031,False,False
+7202,Justin,Robinson,BAR,FC Barcelona,G,"{""id"": 28, ""name"": ""Guard""}",12.7,14.35,1,0.039,False,False
+3782,Nikola,Milutinov,OLY,Olympiacos Piraeus,C,"{""id"": 30, ""name"": ""Center""}",12.5,8.86,1,0.01,False,True
+3787,Nigel,Hayes-davis,PAO,Panathinaikos AKTOR Athens,F,"{""id"": 29, ""name"": ""Forward""}",12.5,12.8,1,0.066,False,False
+3799,Zach,Leday,HTA,Hapoel IBI Tel Aviv,F,"{""id"": 29, ""name"": ""Forward""}",12.5,13.12,1,0.03,False,True
+3812,Jaylen,Hoard,MTA,Maccabi Rapyd Tel Aviv,F,"{""id"": 29, ""name"": ""Forward""}",12.5,10.69,1,0.008,False,False
+11514,Patty,Mills,ASV,LDLC ASVEL Villeurbanne,G,"{""id"": 28, ""name"": ""Guard""}",12.2,13.65,1,0.014,False,False
+11526,Guerschon,Yabusele,PAO,Panathinaikos AKTOR Athens,F,"{""id"": 29, ""name"": ""Forward""}",12.2,10.89,1,0.03,False,False
+7424,Aliou,Diarra,VIR,Virtus Bologna,C,"{""id"": 30, ""name"": ""Center""}",12.1,20.15,1,0.299,False,True
+3785,Josh,Nebo,BAR,FC Barcelona,C,"{""id"": 30, ""name"": ""Center""}",12.0,12.83,0,0.008,True,False
+3767,Shane,Larkin,FBT,Fenerbahce Tarfin Istanbul,G,"{""id"": 28, ""name"": ""Guard""}",11.9,10.15,1,0.01,False,False
+4688,Lonnie,Walker IV,BJK,Besiktas Fuzul Istanbul,G,"{""id"": 28, ""name"": ""Guard""}",11.9,16.96,1,0.051,False,True
+3790,Dzanan,Musa,DUB,Dubai Basketball,G,"{""id"": 28, ""name"": ""Guard""}",11.9,11.01,1,0.007,False,False
+7193,Vasilije,Micic,HTA,Hapoel IBI Tel Aviv,G,"{""id"": 28, ""name"": ""Guard""}",11.8,12.62,1,0.022,False,False
+7218,Kameron,Taylor,VBC,Valencia Basket,F,"{""id"": 29, ""name"": ""Forward""}",11.8,12.53,1,0.032,False,False
+3926,Filip,Petrusev,DUB,Dubai Basketball,F,"{""id"": 29, ""name"": ""Forward""}",11.8,11.39,1,0.017,False,True
+3993,Matthew,Strazel,EFS,Anadolu Efes Istanbul,G,"{""id"": 28, ""name"": ""Guard""}",11.7,14.21,1,0.093,False,True
+3807,Elie,Okobo,DUB,Dubai Basketball,G,"{""id"": 28, ""name"": ""Guard""}",11.7,12.36,1,0.013,False,True
+3773,Nikola,Mirotic,VBC,Valencia Basket,F,"{""id"": 29, ""name"": ""Forward""}",11.6,14.46,1,0.02,False,True
+4247,Chris,Jones,CZV,Crvena Zvezda Meridianbet Belgrade,G,"{""id"": 28, ""name"": ""Guard""}",11.6,12.58,1,0.031,False,False
+11504,Johannes,Thiemann,BAY,FC Bayern Munich,C,"{""id"": 30, ""name"": ""Center""}",11.4,13.42,1,0.033,False,False
+3874,Tyler,Dorsey,OLY,Olympiacos Piraeus,G,"{""id"": 28, ""name"": ""Guard""}",11.4,12.86,0,0.012,True,False
+3910,Roman,Sorkin,MTA,Maccabi Rapyd Tel Aviv,C,"{""id"": 30, ""name"": ""Center""}",11.2,9.65,1,0.007,False,True
+3899,Carsen,Edwards,ZAL,Zalgiris Kaunas,G,"{""id"": 28, ""name"": ""Guard""}",11.2,12.17,1,0.033,False,False
+4096,Mckinley,Wright,DUB,Dubai Basketball,G,"{""id"": 28, ""name"": ""Guard""}",11.1,9.36,1,0.009,False,False
+3930,Yam,Madar,MTA,Maccabi Rapyd Tel Aviv,G,"{""id"": 28, ""name"": ""Guard""}",11.1,15.08,1,0.087,False,False
+3792,Jordan,Loyd,EFS,Anadolu Efes Istanbul,G,"{""id"": 28, ""name"": ""Guard""}",11.1,12.2,1,0.027,False,False
+3833,Armoni,Brooks,VBC,Valencia Basket,G,"{""id"": 28, ""name"": ""Guard""}",10.9,13.04,1,0.031,False,True
+3806,Duane,Washington,BAY,FC Bayern Munich,G,"{""id"": 28, ""name"": ""Guard""}",10.8,13.1,1,0.094,False,True
+3810,Bonzie,Colson,MTA,Maccabi Rapyd Tel Aviv,F,"{""id"": 29, ""name"": ""Forward""}",10.7,11.11,1,0.012,False,True
+3884,Neal,Sako,VBC,Valencia Basket,C,"{""id"": 30, ""name"": ""Center""}",10.7,13.22,1,0.031,False,False
+8730,Kenneth,Faried,KBA,Kosner Baskonia Vitoria-Gasteiz,C,"{""id"": 30, ""name"": ""Center""}",10.6,13.9,0,0.006,True,False
+4808,Bruno,Fernando,EFS,Anadolu Efes Istanbul,C,"{""id"": 30, ""name"": ""Center""}",10.6,12.05,0,0.009,True,False
+3885,Georgios,Bartzokas,OLY,Olympiacos Piraeus,HC,"{""id"": 31, ""name"": ""Head Coach""}",10.6,11.43,1,0.082,False,True
+3777,Will,Clyburn,FBT,Fenerbahce Tarfin Istanbul,F,"{""id"": 29, ""name"": ""Forward""}",10.6,9.88,1,0.021,False,False
+3870,Tyrique,Jones,OLY,Olympiacos Piraeus,C,"{""id"": 30, ""name"": ""Center""}",10.6,9.27,1,0.024,False,False
+11527,Tj,Warren,PBB,Paris Basketball,F,"{""id"": 29, ""name"": ""Forward""}",10.5,10.69,0,0.008,True,False
+3898,Ante,Zizic,BJK,Besiktas Fuzul Istanbul,C,"{""id"": 30, ""name"": ""Center""}",10.4,10.21,1,0.012,False,False
+4882,Daniel,Theis,MTA,Maccabi Rapyd Tel Aviv,C,"{""id"": 30, ""name"": ""Center""}",10.4,9.53,1,0.006,False,False
+4360,Evan,Fournier,OLY,Olympiacos Piraeus,G,"{""id"": 28, ""name"": ""Guard""}",10.4,12.7,1,0.119,False,False
+7269,Austin,Wiley,BAY,FC Bayern Munich,C,"{""id"": 30, ""name"": ""Center""}",10.2,10.14,1,0.002,False,True
+3838,Collin,Malcolm,EFS,Anadolu Efes Istanbul,F,"{""id"": 29, ""name"": ""Forward""}",10.2,13.55,1,0.161,False,False
+3804,Tadas,Sedekerskis,KBA,Kosner Baskonia Vitoria-Gasteiz,F,"{""id"": 29, ""name"": ""Forward""}",10.2,13.1,0,0.004,True,False
+13930,Christian,Koloko,CZV,Crvena Zvezda Meridianbet Belgrade,C,"{""id"": 30, ""name"": ""Center""}",10.2,12.73,1,0.044,False,False
+3868,Zeljko,Obradovic,PAO,Panathinaikos AKTOR Athens,HC,"{""id"": 31, ""name"": ""Head Coach""}",10.1,10.36,1,0.073,False,True
+3851,Andres,Feliz,RMB,Real Madrid,G,"{""id"": 28, ""name"": ""Guard""}",10.1,15.41,1,0.167,False,False
+7197,Oshae,Brissett,MTA,Maccabi Rapyd Tel Aviv,F,"{""id"": 29, ""name"": ""Forward""}",10.1,10.94,1,0.007,False,False
+8808,Eugene,Omoruyi,BJK,Besiktas Fuzul Istanbul,F,"{""id"": 29, ""name"": ""Forward""}",10.0,10.06,0,0.01,True,False
+3821,Donta,Hall,OLY,Olympiacos Piraeus,C,"{""id"": 30, ""name"": ""Center""}",10.0,9.22,1,0.017,False,True
+3808,Codi,Miller-Mcintyre,OLY,Olympiacos Piraeus,G,"{""id"": 28, ""name"": ""Guard""}",9.9,9.48,1,0.03,False,True
+4675,Antonio,Blakeney,HTA,Hapoel IBI Tel Aviv,G,"{""id"": 28, ""name"": ""Guard""}",9.9,11.22,1,0.011,False,True
+3820,Alec,Peters,MIL,Armani Olimpia Milan,F,"{""id"": 29, ""name"": ""Forward""}",9.9,9.07,1,0.027,False,True
+3774,Tornike,Shengelia,DUB,Dubai Basketball,F,"{""id"": 29, ""name"": ""Forward""}",9.9,5.59,1,0.011,False,False
+7362,Umoja,Gibson,BAR,FC Barcelona,G,"{""id"": 28, ""name"": ""Guard""}",9.8,12.0,0,0.002,True,False
+8815,Cameron,Payne,EFS,Anadolu Efes Istanbul,G,"{""id"": 28, ""name"": ""Guard""}",9.8,12.09,1,0.033,False,False
+8846,Tonye,Jekiri,PAR,Partizan Mozzart Bet Belgrade,C,"{""id"": 30, ""name"": ""Center""}",9.8,15.1,1,0.035,False,False
+11545,Marcus,Carr,VIR,Virtus Bologna,G,"{""id"": 28, ""name"": ""Guard""}",9.8,11.04,1,0.012,False,False
+3888,Sterling,Brown,ZAL,Zalgiris Kaunas,G,"{""id"": 28, ""name"": ""Guard""}",9.7,9.86,1,0.015,False,True
+3825,Juancho,Hernangomez,PAO,Panathinaikos AKTOR Athens,F,"{""id"": 29, ""name"": ""Forward""}",9.7,8.11,1,0.012,False,True
+4884,Jimmy,Clark III,MTA,Maccabi Rapyd Tel Aviv,G,"{""id"": 28, ""name"": ""Guard""}",9.6,10.2,1,0.008,False,True
+11507,Amir,Coffey,HTA,Hapoel IBI Tel Aviv,F,"{""id"": 29, ""name"": ""Forward""}",9.6,5.99,1,0.002,False,False
+3842,Scottie,Wilbekin,BJK,Besiktas Fuzul Istanbul,G,"{""id"": 28, ""name"": ""Guard""}",9.5,12.74,1,0.079,False,False
+11547,Wendell,Moore,VIR,Virtus Bologna,G,"{""id"": 28, ""name"": ""Guard""}",9.5,11.36,1,0.005,False,True
+11511,Chris,Duarte,KBA,Kosner Baskonia Vitoria-Gasteiz,G,"{""id"": 28, ""name"": ""Guard""}",9.5,10.57,1,0.005,False,True
+3822,Joel,Bolomboy,ASV,LDLC ASVEL Villeurbanne,C,"{""id"": 30, ""name"": ""Center""}",9.4,8.98,1,0.01,False,False
+3841,Tomas,Satoransky,HTA,Hapoel IBI Tel Aviv,G,"{""id"": 28, ""name"": ""Guard""}",9.4,9.38,1,0.004,False,True
+8762,Jared,Rhoden,PBB,Paris Basketball,G,"{""id"": 28, ""name"": ""Guard""}",9.4,10.93,1,0.006,False,True
+3864,Timothé,Luwawu-Cabarrot,RMB,Real Madrid,F,"{""id"": 29, ""name"": ""Forward""}",9.4,5.49,1,0.032,False,True
+11544,Trent,Frazier,VIR,Virtus Bologna,G,"{""id"": 28, ""name"": ""Guard""}",9.4,8.49,1,0.002,False,False
+11517,Tyty,Washington,ASV,LDLC ASVEL Villeurbanne,G,"{""id"": 28, ""name"": ""Guard""}",9.4,11.2,1,0.005,False,True
+11515,Tremont,Waters,ASV,LDLC ASVEL Villeurbanne,G,"{""id"": 28, ""name"": ""Guard""}",9.3,9.55,1,0.003,False,True
+11529,Alize,Johnson,PBB,Paris Basketball,F,"{""id"": 29, ""name"": ""Forward""}",9.3,8.93,1,0.006,False,False
+3878,Rolands,Smits,KBA,Kosner Baskonia Vitoria-Gasteiz,C,"{""id"": 30, ""name"": ""Center""}",9.3,9.75,1,0.001,False,True
+7338,Both,Gach,ASV,LDLC ASVEL Villeurbanne,F,"{""id"": 29, ""name"": ""Forward""}",9.2,10.25,1,0.01,False,True
+11516,Jae,Crowder,ASV,LDLC ASVEL Villeurbanne,F,"{""id"": 29, ""name"": ""Forward""}",9.1,10.12,1,0.016,False,False
+11503,Marjon,Beauchamp,BAY,FC Bayern Munich,F,"{""id"": 29, ""name"": ""Forward""}",9.1,6.79,1,0.005,False,False
+11516,Jae,Crowder,ASV,LDLC ASVEL Villeurbanne,F,"{""id"": 29, ""name"": ""Forward""}",9.1,10.12,1,0.016,False,False
+11519,Hugo,Besson,ASV,LDLC ASVEL Villeurbanne,G,"{""id"": 28, ""name"": ""Guard""}",9.1,11.06,1,0.003,False,False
+3779,Kostas,Sloukas,PAO,Panathinaikos AKTOR Athens,G,"{""id"": 28, ""name"": ""Guard""}",9.0,7.08,0,0.003,True,False
+3946,Andreas,Obst,BAY,FC Bayern Munich,G,"{""id"": 28, ""name"": ""Guard""}",9.0,8.42,1,0.023,False,False
+4712,Marcus,Bingham,FBT,Fenerbahce Tarfin Istanbul,C,"{""id"": 30, ""name"": ""Center""}",9.0,7.42,1,0.006,False,True
+7237,Nathan,Reuvers,VBC,Valencia Basket,F,"{""id"": 29, ""name"": ""Forward""}",9.0,8.71,0,0.003,True,False
+3859,Vladimir,Lucic,BAY,FC Bayern Munich,F,"{""id"": 29, ""name"": ""Forward""}",8.9,9.5,1,0.011,False,True
+3872,Pedro,Martinez,RMB,Real Madrid,HC,"{""id"": 31, ""name"": ""Head Coach""}",8.9,7.86,1,0.033,False,True
+7268,Rj,Cole,MIL,Armani Olimpia Milan,G,"{""id"": 28, ""name"": ""Guard""}",8.9,9.67,1,0.004,False,True
+11528,Tyson,Etienne,PBB,Paris Basketball,G,"{""id"": 28, ""name"": ""Guard""}",8.9,7.25,1,0.005,False,True
+13960,Killian,Hayes,BAR,FC Barcelona,G,"{""id"": 28, ""name"": ""Guard""}",8.9,0.0,0,0.0,True,False
+3881,Leandro,Bolmaro,MIL,Armani Olimpia Milan,G,"{""id"": 28, ""name"": ""Guard""}",8.8,9.15,0,0.004,True,False
+3911,Kevarrius,Hayes,PAR,Partizan Mozzart Bet Belgrade,C,"{""id"": 30, ""name"": ""Center""}",8.8,12.3,1,0.033,False,True
+4180,Devon,Dotson,BJK,Besiktas Fuzul Istanbul,G,"{""id"": 28, ""name"": ""Guard""}",8.8,9.63,1,0.004,False,False
+7194,Chuma,Okeke,RMB,Real Madrid,F,"{""id"": 29, ""name"": ""Forward""}",8.8,9.58,1,0.011,False,True
+11505,Johnny,Juzang,FBT,Fenerbahce Tarfin Istanbul,F,"{""id"": 29, ""name"": ""Forward""}",8.8,8.29,1,0.008,False,True
+3981,Mouhamet,Diouf,VIR,Virtus Bologna,C,"{""id"": 30, ""name"": ""Center""}",8.7,8.13,1,0.004,False,False
+4108,Dj,Stewart,KBA,Kosner Baskonia Vitoria-Gasteiz,G,"{""id"": 28, ""name"": ""Guard""}",8.7,9.09,1,0.005,False,False
+9064,Kessler,Edwards,VIR,Virtus Bologna,F,"{""id"": 29, ""name"": ""Forward""}",8.7,7.89,1,0.007,False,False
+11546,Bobi,Klintman,VIR,Virtus Bologna,C,"{""id"": 30, ""name"": ""Center""}",8.7,7.65,1,0.001,False,True
+3875,Marko,Guduric,MIL,Armani Olimpia Milan,G,"{""id"": 28, ""name"": ""Guard""}",8.6,7.75,1,0.025,False,False
+3925,Devon,Hall,MIL,Armani Olimpia Milan,G,"{""id"": 28, ""name"": ""Guard""}",8.6,10.41,1,0.014,False,False
+3934,Isaac,Bonga,PAO,Panathinaikos AKTOR Athens,F,"{""id"": 29, ""name"": ""Forward""}",8.6,5.33,1,0.024,False,False
+7209,Lamar,Stevens,PAR,Partizan Mozzart Bet Belgrade,F,"{""id"": 29, ""name"": ""Forward""}",8.6,12.11,0,0.018,True,False
+8721,Jared,Butler,CZV,Crvena Zvezda Meridianbet Belgrade,G,"{""id"": 28, ""name"": ""Guard""}",8.6,7.47,1,0.039,False,True
+11532,Ethan,Thompson,PAR,Partizan Mozzart Bet Belgrade,G,"{""id"": 28, ""name"": ""Guard""}",8.6,7.22,0,0.005,True,False
+3907,Jaron,Blossomgame,DUB,Dubai Basketball,F,"{""id"": 29, ""name"": ""Forward""}",8.5,7.77,1,0.013,False,True
+7212,Derrick,Alston Jr.,VIR,Virtus Bologna,F,"{""id"": 29, ""name"": ""Forward""}",8.5,9.44,1,0.014,False,False
+7217,Tyson,Carter,CZV,Crvena Zvezda Meridianbet Belgrade,G,"{""id"": 28, ""name"": ""Guard""}",8.5,10.9,1,0.146,False,False
+7229,Mouhamed,Faye,PBB,Paris Basketball,C,"{""id"": 30, ""name"": ""Center""}",8.5,10.65,1,0.02,False,False
+11518,Mathis,Dossou-yovo,ASV,LDLC ASVEL Villeurbanne,F,"{""id"": 29, ""name"": ""Forward""}",8.5,9.25,1,0.004,False,True
+3897,Saras,Jasikevicius,FBT,Fenerbahce Tarfin Istanbul,HC,"{""id"": 31, ""name"": ""Head Coach""}",8.4,7.5,1,0.054,False,True
+8714,Kobi,Simmons,KBA,Kosner Baskonia Vitoria-Gasteiz,G,"{""id"": 28, ""name"": ""Guard""}",8.4,6.68,1,0.005,False,False
+11492,Jaylen,Nowell,BJK,Besiktas Fuzul Istanbul,G,"{""id"": 28, ""name"": ""Guard""}",8.4,8.28,0,0.002,True,False
+11543,Rasheed,Bello,VIR,Virtus Bologna,G,"{""id"": 28, ""name"": ""Guard""}",8.4,5.44,1,0.001,False,True
+3815,Trent,Forrest,FBT,Fenerbahce Tarfin Istanbul,G,"{""id"": 28, ""name"": ""Guard""}",8.3,5.87,1,0.006,False,True
+3846,Tyson,Ward,OLY,Olympiacos Piraeus,F,"{""id"": 29, ""name"": ""Forward""}",8.3,9.83,1,0.058,False,False
+3892,Rokas,Jokubaitis,BAY,FC Bayern Munich,G,"{""id"": 28, ""name"": ""Guard""}",8.3,8.86,1,0.011,False,False
+3948,Mbaye,Ndiaye,OLY,Olympiacos Piraeus,F,"{""id"": 29, ""name"": ""Forward""}",8.3,10.34,1,0.039,False,True
+4210,Anthony,Brown,BJK,Besiktas Fuzul Istanbul,F,"{""id"": 29, ""name"": ""Forward""}",8.3,7.64,1,0.006,False,True
+4255,Xavier,Albert,VBC,Valencia Basket,HC,"{""id"": 31, ""name"": ""Head Coach""}",8.3,11.07,1,0.037,False,True
+11494,Patrick,Baldwin Jr,CZV,Crvena Zvezda Meridianbet Belgrade,C,"{""id"": 30, ""name"": ""Center""}",8.3,4.84,1,0.004,False,True
+11501,Tyrese,Martin,BAR,FC Barcelona,F,"{""id"": 29, ""name"": ""Forward""}",8.3,8.21,1,0.008,False,True
+3914,Nigel,Williams-Goss,ZAL,Zalgiris Kaunas,G,"{""id"": 28, ""name"": ""Guard""}",8.2,6.2,0,0.005,True,False
+3957,Oscar,Da Silva,BAY,FC Bayern Munich,F,"{""id"": 29, ""name"": ""Forward""}",8.2,10.39,1,0.046,False,True
+4097,Nikola,Tanaskovic,PAR,Partizan Mozzart Bet Belgrade,C,"{""id"": 30, ""name"": ""Center""}",8.2,9.04,1,0.018,False,True
+4340,Kyle,Allman,PAR,Partizan Mozzart Bet Belgrade,G,"{""id"": 28, ""name"": ""Guard""}",8.2,6.69,1,0.009,False,True
+7346,Zacharie,Perrin,KBA,Kosner Baskonia Vitoria-Gasteiz,C,"{""id"": 30, ""name"": ""Center""}",8.2,22.0,1,0.012,False,True
+8463,Kai,Jones,EFS,Anadolu Efes Istanbul,C,"{""id"": 30, ""name"": ""Center""}",8.2,7.97,1,0.009,False,False
+11491,David,Dejulius,BJK,Besiktas Fuzul Istanbul,G,"{""id"": 28, ""name"": ""Guard""}",8.2,6.38,1,0.003,False,True
+13948,Dwight,Powell,FBT,Fenerbahce Tarfin Istanbul,C,"{""id"": 30, ""name"": ""Center""}",8.2,7.56,1,0.004,False,False
+3980,Aleksander,Balcerowski,BAR,FC Barcelona,C,"{""id"": 30, ""name"": ""Center""}",8.1,9.06,1,0.045,False,True
+11530,Maozinha,Pereira,PBB,Paris Basketball,F,"{""id"": 29, ""name"": ""Forward""}",8.1,7.25,1,0.002,False,True
+11536,Damian,Jones,RMB,Real Madrid,C,"{""id"": 30, ""name"": ""Center""}",8.1,7.44,1,0.004,False,True
+3776,Wenyen,Gabriel,BJK,Besiktas Fuzul Istanbul,C,"{""id"": 30, ""name"": ""Center""}",8.0,7.82,0,0.005,True,False
+3918,Marius,Grigonis,ZAL,Zalgiris Kaunas,F,"{""id"": 29, ""name"": ""Forward""}",8.0,10.71,1,0.057,False,True
+11499,Tosan,Evbuomwan,BAR,FC Barcelona,F,"{""id"": 29, ""name"": ""Forward""}",8.0,6.69,0,0.001,True,False
+11522,Keaton,Wallace,MTA,Maccabi Rapyd Tel Aviv,G,"{""id"": 28, ""name"": ""Guard""}",8.0,4.55,1,0.004,False,True
+3860,Devin,Booker,MIL,Armani Olimpia Milan,C,"{""id"": 30, ""name"": ""Center""}",7.9,6.52,0,0.004,True,False
+4257,Jaime,Pradilla,RMB,Real Madrid,F,"{""id"": 29, ""name"": ""Forward""}",7.9,7.15,1,0.009,False,False
+11512,Aj,Lawson,KBA,Kosner Baskonia Vitoria-Gasteiz,G,"{""id"": 28, ""name"": ""Guard""}",7.9,8.28,1,0.005,False,False
+3831,Darius,Thompson,MIL,Armani Olimpia Milan,G,"{""id"": 28, ""name"": ""Guard""}",7.8,6.83,1,0.009,False,False
+3788,Keenan,Evans,ZAL,Zalgiris Kaunas,G,"{""id"": 28, ""name"": ""Guard""}",7.7,6.0,1,0.005,False,False
+3856,Isaia,Cordinier,EFS,Anadolu Efes Istanbul,G,"{""id"": 28, ""name"": ""Guard""}",7.7,0.0,0,0.001,True,False
+3862,Jasiel,Rivero,VBC,Valencia Basket,C,"{""id"": 30, ""name"": ""Center""}",7.7,8.48,0,0.005,True,False
+4081,Conor,Morgan,BJK,Besiktas Fuzul Istanbul,F,"{""id"": 29, ""name"": ""Forward""}",7.7,7.62,1,0.007,False,True
+4164,Johnathan,Motley,CZV,Crvena Zvezda Meridianbet Belgrade,C,"{""id"": 30, ""name"": ""Center""}",7.7,-1.66,1,0.006,False,True
+4192,Marcio,Santos,KBA,Kosner Baskonia Vitoria-Gasteiz,C,"{""id"": 30, ""name"": ""Center""}",7.7,9.0,0,0.0,True,False
+7258,Daron,Russell,EFS,Anadolu Efes Istanbul,G,"{""id"": 28, ""name"": ""Guard""}",7.7,2.34,1,0.002,False,True
+11489,Jason,Burnell,MIL,Armani Olimpia Milan,F,"{""id"": 29, ""name"": ""Forward""}",7.7,6.74,1,0.003,False,True
+3963,Alessandro,Pajola,PAR,Partizan Mozzart Bet Belgrade,G,"{""id"": 28, ""name"": ""Guard""}",7.6,8.52,1,0.03,False,True
+3973,Joel,Parra,BAR,FC Barcelona,F,"{""id"": 29, ""name"": ""Forward""}",7.6,8.8,1,0.075,False,False
+4195,Justinian,Jessup,BAY,FC Bayern Munich,G,"{""id"": 28, ""name"": ""Guard""}",7.6,7.82,1,0.005,False,True
+4670,Saben,Lee,ZAL,Zalgiris Kaunas,G,"{""id"": 28, ""name"": ""Guard""}",7.6,7.35,1,0.004,False,True
+7204,TJ,Leaf,MTA,Maccabi Rapyd Tel Aviv,F,"{""id"": 29, ""name"": ""Forward""}",7.6,3.06,1,0.002,False,True
+7235,Xavi,Pascual,DUB,Dubai Basketball,HC,"{""id"": 31, ""name"": ""Head Coach""}",7.6,5.71,1,0.028,False,True
+11508,Jacob,Toppin,HTA,Hapoel IBI Tel Aviv,F,"{""id"": 29, ""name"": ""Forward""}",7.6,4.39,1,0.002,False,True
+13936,Robert,Franks,PAR,Partizan Mozzart Bet Belgrade,F,"{""id"": 29, ""name"": ""Forward""}",7.6,9.14,1,0.013,False,False
+3801,Nicolo,Melli,FBT,Fenerbahce Tarfin Istanbul,F,"{""id"": 29, ""name"": ""Forward""}",7.5,7.8,0,0.01,True,False
+3853,Jerian,Grant,PAO,Panathinaikos AKTOR Athens,G,"{""id"": 28, ""name"": ""Guard""}",7.5,7.21,1,0.013,False,True
+4246,Semi,Ojeleye,CZV,Crvena Zvezda Meridianbet Belgrade,F,"{""id"": 29, ""name"": ""Forward""}",7.5,8.8,1,0.03,False,True
+11500,Stanley,Umude,BAR,FC Barcelona,G,"{""id"": 28, ""name"": ""Guard""}",7.5,5.78,1,0.002,False,True
+3940,Nick,Weiler-Babb,CZV,Crvena Zvezda Meridianbet Belgrade,G,"{""id"": 28, ""name"": ""Guard""}",7.4,4.4,1,0.009,False,True
+7203,Miles,Norris,BAY,FC Bayern Munich,F,"{""id"": 29, ""name"": ""Forward""}",7.4,6.54,1,0.003,False,True
+8368,Mamadi,Diakite,DUB,Dubai Basketball,C,"{""id"": 30, ""name"": ""Center""}",7.4,4.92,1,0.004,False,True
+11534,Olivier,Sarr,RMB,Real Madrid,C,"{""id"": 30, ""name"": ""Center""}",7.4,4.78,1,0.001,False,True
+8727,Braxton,Key,FBT,Fenerbahce Tarfin Istanbul,F,"{""id"": 29, ""name"": ""Forward""}",7.3,8.51,0,0.03,True,False
+3905,Iffe,Lundberg,MTA,Maccabi Rapyd Tel Aviv,G,"{""id"": 28, ""name"": ""Guard""}",7.2,7.73,0,0.006,True,False
+3909,Aleksander,Sekulic,BAR,FC Barcelona,HC,"{""id"": 31, ""name"": ""Head Coach""}",7.2,4.29,1,0.007,False,True
+8993,Cory,Joseph,OLY,Olympiacos Piraeus,G,"{""id"": 28, ""name"": ""Guard""}",7.2,7.22,1,0.068,False,False
+11488,Santi,Yusta,EFS,Anadolu Efes Istanbul,F,"{""id"": 29, ""name"": ""Forward""}",7.2,5.67,1,0.005,False,True
+3826,Frank,Ntilikina,PBB,Paris Basketball,G,"{""id"": 28, ""name"": ""Guard""}",7.1,7.15,1,0.011,False,False
+4073,Tai,Odiase,HTA,Hapoel IBI Tel Aviv,C,"{""id"": 30, ""name"": ""Center""}",7.1,7.97,1,0.018,False,False
+7220,Ebuka,Izundu,CZV,Crvena Zvezda Meridianbet Belgrade,C,"{""id"": 30, ""name"": ""Center""}",7.0,3.88,1,0.007,False,True
+11513,Damion,Baugh,KBA,Kosner Baskonia Vitoria-Gasteiz,G,"{""id"": 28, ""name"": ""Guard""}",7.0,6.32,1,0.001,False,True
+12460,DaQuan,Jeffries,BJK,Besiktas Fuzul Istanbul,F,"{""id"": 29, ""name"": ""Forward""}",7.0,6.32,1,0.027,False,False
+3824,Luca,Vildoza,PAR,Partizan Mozzart Bet Belgrade,G,"{""id"": 28, ""name"": ""Guard""}",6.9,7.66,1,0.026,False,True
+3967,Dario,Brizuela,BAR,FC Barcelona,G,"{""id"": 28, ""name"": ""Guard""}",6.9,7.68,1,0.056,False,False
+4280,Marek,Blazevic,ZAL,Zalgiris Kaunas,C,"{""id"": 30, ""name"": ""Center""}",6.9,1.55,1,0.002,False,True
+11537,Gonzalo,Corbalan,VBC,Valencia Basket,G,"{""id"": 28, ""name"": ""Guard""}",6.9,4.45,1,0.002,False,True
+3883,Johannes,Voigtmann,BAY,FC Bayern Munich,C,"{""id"": 30, ""name"": ""Center""}",6.8,6.65,1,0.01,False,False
+3803,Gabriel,Deck,RMB,Real Madrid,F,"{""id"": 29, ""name"": ""Forward""}",6.7,-1.0,0,0.003,True,False
+3880,Derek ,Willis,PAR,Partizan Mozzart Bet Belgrade,F,"{""id"": 29, ""name"": ""Forward""}",6.7,5.5,0,0.002,True,False
+4006,Tomas,Masiulis,ZAL,Zalgiris Kaunas,HC,"{""id"": 31, ""name"": ""Head Coach""}",6.7,4.29,1,0.045,False,True
+4124,Kevin,Kokila,VIR,Virtus Bologna,C,"{""id"": 30, ""name"": ""Center""}",6.7,4.29,1,0.001,False,True
+4172,Dimitris,Itoudis,HTA,Hapoel IBI Tel Aviv,HC,"{""id"": 31, ""name"": ""Head Coach""}",6.7,2.5,1,0.057,False,True
+12145,Nick,Smith Jr,RMB,Real Madrid,G,"{""id"": 28, ""name"": ""Guard""}",6.7,5.07,1,0.003,False,True
+3780,Furkan,Korkmaz,BJK,Besiktas Fuzul Istanbul,F,"{""id"": 29, ""name"": ""Forward""}",6.6,4.61,1,0.003,False,True
+3943,Joan,Penarroya,PAR,Partizan Mozzart Bet Belgrade,HC,"{""id"": 31, ""name"": ""Head Coach""}",6.6,6.79,1,0.074,False,True
+4375,Arnas,Butkevicius,ZAL,Zalgiris Kaunas,F,"{""id"": 29, ""name"": ""Forward""}",6.6,6.39,1,0.011,False,False
+11490,Garrison,Mathews,MIL,Armani Olimpia Milan,G,"{""id"": 28, ""name"": ""Guard""}",6.6,4.44,1,0.002,False,True
+11502,Olivier,Nkamhoua,BAR,FC Barcelona,F,"{""id"": 29, ""name"": ""Forward""}",6.6,5.92,1,0.01,False,False
+3975,Sebastian,Herrera,PBB,Paris Basketball,G,"{""id"": 28, ""name"": ""Guard""}",6.5,8.44,1,0.075,False,False
+11538,Mo,Gueye,VBC,Valencia Basket,F,"{""id"": 29, ""name"": ""Forward""}",6.5,1.77,1,0.002,False,True
+11558,Justin,Minaya,BAR,FC Barcelona,F,"{""id"": 29, ""name"": ""Forward""}",6.5,5.21,1,0.006,False,False
+3797,Moustapha,Fall,PAO,Panathinaikos AKTOR Athens,C,"{""id"": 30, ""name"": ""Center""}",6.4,4.65,1,0.009,False,False
+3861,Thomas,Walkup,DUB,Dubai Basketball,G,"{""id"": 28, ""name"": ""Guard""}",6.4,3.65,1,0.008,False,True
+7243,Nathan,Sestina,ASV,LDLC ASVEL Villeurbanne,F,"{""id"": 29, ""name"": ""Forward""}",6.4,4.82,1,0.005,False,True
+7422,Ercan,Osmani,EFS,Anadolu Efes Istanbul,F,"{""id"": 29, ""name"": ""Forward""}",6.4,3.06,1,0.01,False,True
+3917,Kamar,Baldwin,MTA,Maccabi Rapyd Tel Aviv,G,"{""id"": 28, ""name"": ""Guard""}",6.3,6.55,1,0.012,False,False
+3960,Tamir,Blatt,HTA,Hapoel IBI Tel Aviv,G,"{""id"": 28, ""name"": ""Guard""}",6.3,0.0,1,0.001,False,True
+4084,Dustin,Sleva,ZAL,Zalgiris Kaunas,F,"{""id"": 29, ""name"": ""Forward""}",6.3,6.82,1,0.018,False,True
+7215,Dylan,Osetkowski,VBC,Valencia Basket,F,"{""id"": 29, ""name"": ""Forward""}",6.3,5.25,1,0.009,False,False
+13935,Antonio,Reeves,PAR,Partizan Mozzart Bet Belgrade,G,"{""id"": 28, ""name"": ""Guard""}",6.3,2.29,1,0.003,False,False
+3818,Bruno,Caboclo,HTA,Hapoel IBI Tel Aviv,C,"{""id"": 30, ""name"": ""Center""}",6.2,4.43,1,0.006,False,True
+3921,Pablo,Laso,EFS,Anadolu Efes Istanbul,HC,"{""id"": 31, ""name"": ""Head Coach""}",6.2,2.5,1,0.063,False,True
+4094,Kenan,Kamenjas,KBA,Kosner Baskonia Vitoria-Gasteiz,C,"{""id"": 30, ""name"": ""Center""}",6.2,16.5,1,0.299,False,False
+11535,Max,Shulga,RMB,Real Madrid,G,"{""id"": 28, ""name"": ""Guard""}",6.2,1.13,1,0.001,False,True
+3938,Ibon,Navarro,CZV,Crvena Zvezda Meridianbet Belgrade,HC,"{""id"": 31, ""name"": ""Head Coach""}",6.1,3.93,1,0.141,False,True
+4167,Ish,Wainright,HTA,Hapoel IBI Tel Aviv,F,"{""id"": 29, ""name"": ""Forward""}",6.1,5.69,1,0.015,False,False
+4251,Brancou,Badio,PAO,Panathinaikos AKTOR Athens,G,"{""id"": 28, ""name"": ""Guard""}",6.1,4.05,1,0.025,False,True
+3845,Joffrey,Lauvergne,PAR,Partizan Mozzart Bet Belgrade,C,"{""id"": 30, ""name"": ""Center""}",6.0,0.46,1,0.003,False,True
+3991,Alberto,Abalde,RMB,Real Madrid,F,"{""id"": 29, ""name"": ""Forward""}",6.0,8.14,1,0.128,False,True
+4758,Perry,Dozier,EFS,Anadolu Efes Istanbul,G,"{""id"": 28, ""name"": ""Guard""}",6.0,4.41,1,0.007,False,True
+7210,Omari,Moore,VBC,Valencia Basket,G,"{""id"": 28, ""name"": ""Guard""}",6.0,3.38,1,0.004,False,True
+7238,Rodions,Kurucs,KBA,Kosner Baskonia Vitoria-Gasteiz,F,"{""id"": 29, ""name"": ""Forward""}",6.0,6.63,1,0.014,False,False
+3828,Georgios,Papagiannis,EFS,Anadolu Efes Istanbul,C,"{""id"": 30, ""name"": ""Center""}",5.9,3.45,1,0.005,False,True
+3836,Konstantinos,Mitoglou,PAO,Panathinaikos AKTOR Athens,F,"{""id"": 29, ""name"": ""Forward""}",5.9,7.66,1,0.06,False,True
+3852,Edgaras,Ulanovas,ZAL,Zalgiris Kaunas,F,"{""id"": 29, ""name"": ""Forward""}",5.9,5.89,1,0.011,False,True
+3992,Terry,Tarpey,PBB,Paris Basketball,G,"{""id"": 28, ""name"": ""Guard""}",5.9,5.45,1,0.004,False,True
+7867,Armando,Bacot,MTA,Maccabi Rapyd Tel Aviv,C,"{""id"": 30, ""name"": ""Center""}",5.9,5.05,1,0.004,False,True
+3869,Mikael,Jantunen,RMB,Real Madrid,F,"{""id"": 29, ""name"": ""Forward""}",5.8,7.91,0,0.013,True,False
+11520,Yves,Pons,ASV,LDLC ASVEL Villeurbanne,F,"{""id"": 29, ""name"": ""Forward""}",5.8,3.88,1,0.002,False,True
+4129,Myles,Cale,ASV,LDLC ASVEL Villeurbanne,G,"{""id"": 28, ""name"": ""Guard""}",5.7,4.64,1,0.003,False,True
+4159,Khadeen,Carrington,HTA,Hapoel IBI Tel Aviv,G,"{""id"": 28, ""name"": ""Guard""}",5.6,1.53,1,0.001,False,True
+4212,Yoan,Makoundou,BAR,FC Barcelona,C,"{""id"": 30, ""name"": ""Center""}",5.6,0.0,1,0.001,False,True
+7232,Bodian,Massa,ASV,LDLC ASVEL Villeurbanne,F,"{""id"": 29, ""name"": ""Forward""}",5.6,4.71,1,0.008,False,True
+11509,Eugene,German,HTA,Hapoel IBI Tel Aviv,G,"{""id"": 28, ""name"": ""Guard""}",5.6,2.44,1,0.001,False,True
+3952,Mam,Jaiteh,DUB,Dubai Basketball,C,"{""id"": 30, ""name"": ""Center""}",5.4,0.0,0,0.001,True,False
+3995,Maxime,Lefevre,PBB,Paris Basketball,HC,"{""id"": 31, ""name"": ""Head Coach""}",5.2,3.21,1,0.072,False,True
+4009,Ousmane,Diop,MIL,Armani Olimpia Milan,C,"{""id"": 30, ""name"": ""Center""}",5.2,8.16,1,0.149,False,True
+7223,Clement,Frisch,KBA,Kosner Baskonia Vitoria-Gasteiz,F,"{""id"": 29, ""name"": ""Forward""}",5.2,6.09,1,0.029,False,True
+3904,Justin,Anderson,DUB,Dubai Basketball,F,"{""id"": 29, ""name"": ""Forward""}",5.1,0.0,1,0.005,False,True
+3915,Matteo,Spagnolo,KBA,Kosner Baskonia Vitoria-Gasteiz,G,"{""id"": 28, ""name"": ""Guard""}",5.1,3.76,1,0.019,False,True
+3922,Juhann,Begarin,ASV,LDLC ASVEL Villeurbanne,F,"{""id"": 29, ""name"": ""Forward""}",5.1,0.0,0,0.001,True,False
+7234,Yankuba,Sima,VBC,Valencia Basket,C,"{""id"": 30, ""name"": ""Center""}",5.1,0.0,1,0.004,False,True
+10947,Marcelinho,Huertas,DUB,Dubai Basketball,G,"{""id"": 28, ""name"": ""Guard""}",5.1,4.2,1,0.011,False,True
+11506,Ignas,Sargiunas,FBT,Fenerbahce Tarfin Istanbul,G,"{""id"": 28, ""name"": ""Guard""}",5.1,4.3,1,0.008,False,True
+11521,Marc-owen,Fodzo Dada,ASV,LDLC ASVEL Villeurbanne,G,"{""id"": 28, ""name"": ""Guard""}",5.1,5.75,1,0.056,False,False
+11525,Antonis,Karagiannidis,OLY,Olympiacos Piraeus,C,"{""id"": 30, ""name"": ""Center""}",5.1,0.0,1,0.002,False,True
+3942,Maodo,Lo,ZAL,Zalgiris Kaunas,G,"{""id"": 28, ""name"": ""Guard""}",5.0,1.6,1,0.011,False,True
+3983,Dejan,Davidovac,CZV,Crvena Zvezda Meridianbet Belgrade,F,"{""id"": 29, ""name"": ""Forward""}",5.0,6.91,1,0.131,False,True
+4258,Josep,Puerto,VBC,Valencia Basket,G,"{""id"": 28, ""name"": ""Guard""}",5.0,5.19,1,0.03,False,True
+7219,Amath,M'baye,PBB,Paris Basketball,F,"{""id"": 29, ""name"": ""Forward""}",5.0,0.0,1,0.003,False,True
+7328,Kaodirichi,Akobundu-Ehiogu,ZAL,Zalgiris Kaunas,C,"{""id"": 30, ""name"": ""Center""}",5.0,2.2,1,0.005,False,True
+7390,Tobias,Jensen,BAY,FC Bayern Munich,G,"{""id"": 28, ""name"": ""Guard""}",5.0,1.93,1,0.002,False,True
+8834,Chris,Silva,PAR,Partizan Mozzart Bet Belgrade,C,"{""id"": 30, ""name"": ""Center""}",5.0,-1.38,1,0.009,False,True
+3916,Gabriele,Procida,RMB,Real Madrid,F,"{""id"": 29, ""name"": ""Forward""}",4.9,6.38,1,0.094,False,False
+3927,Daulton,Hommes,PBB,Paris Basketball,F,"{""id"": 29, ""name"": ""Forward""}",4.8,3.44,1,0.004,False,True
+7225,David,Kramer,CZV,Crvena Zvezda Meridianbet Belgrade,G,"{""id"": 28, ""name"": ""Guard""}",4.8,3.1,1,0.023,False,True
+3835,Usman,Garuba,RMB,Real Madrid,C,"{""id"": 30, ""name"": ""Center""}",4.7,0.0,0,0.002,True,False
+3924,Luca,Banchi,MIL,Armani Olimpia Milan,HC,"{""id"": 31, ""name"": ""Head Coach""}",4.7,-1.07,1,0.033,False,True
+3936,Nikos,Rogkavopoulos,PAO,Panathinaikos AKTOR Athens,F,"{""id"": 29, ""name"": ""Forward""}",4.7,9.92,1,0.1,False,True
+7378,Agustin,Ubal,BAR,FC Barcelona,G,"{""id"": 28, ""name"": ""Guard""}",4.7,3.3,1,0.005,False,True
+8644,Stefan,Joksimovic,KBA,Kosner Baskonia Vitoria-Gasteiz,F,"{""id"": 29, ""name"": ""Forward""}",4.7,4.36,1,0.133,False,True
+11498,Davion,Mintz,DUB,Dubai Basketball,G,"{""id"": 28, ""name"": ""Guard""}",4.7,2.5,1,0.002,False,True
+3886,Daniel,Hackett,VIR,Virtus Bologna,G,"{""id"": 28, ""name"": ""Guard""}",4.5,4.12,1,0.029,False,True
+3950,Ognjen,Dobric,CZV,Crvena Zvezda Meridianbet Belgrade,F,"{""id"": 29, ""name"": ""Forward""}",4.5,4.43,1,0.074,False,True
+3964,Alex,Mumbru,VIR,Virtus Bologna,HC,"{""id"": 31, ""name"": ""Head Coach""}",4.5,1.43,1,0.035,False,True
+11523,Shane,Hunter,MTA,Maccabi Rapyd Tel Aviv,C,"{""id"": 30, ""name"": ""Center""}",4.5,0.0,1,0.005,False,True
+4215,Max,Heidegger,HTA,Hapoel IBI Tel Aviv,G,"{""id"": 28, ""name"": ""Guard""}",4.4,0.0,1,0.003,False,True
+11541,Alvaro,Cardenas,VBC,Valencia Basket,G,"{""id"": 28, ""name"": ""Guard""}",4.4,4.61,1,0.045,False,True
+3896,Juan,Nunez,BAR,FC Barcelona,G,"{""id"": 28, ""name"": ""Guard""}",4.3,4.92,1,0.019,False,True
+3971,Vanja,Marinkovic,PAR,Partizan Mozzart Bet Belgrade,G,"{""id"": 28, ""name"": ""Guard""}",4.3,4.94,1,0.081,False,True
+4086,Dusan,Alimpijevic,BJK,Besiktas Fuzul Istanbul,HC,"{""id"": 31, ""name"": ""Head Coach""}",4.3,0.71,1,0.034,False,True
+4234,Tyler,Ennis,HTA,Hapoel IBI Tel Aviv,G,"{""id"": 28, ""name"": ""Guard""}",4.3,0.0,0,0.0,True,False
+4546,Joel,Ayayi,PBB,Paris Basketball,G,"{""id"": 28, ""name"": ""Guard""}",4.3,4.35,1,0.019,False,True
+3933,Leopold,Cavaliere,PBB,Paris Basketball,F,"{""id"": 29, ""name"": ""Forward""}",4.2,4.15,1,0.056,False,True
+3947,Bryant,Dunston,OLY,Olympiacos Piraeus,C,"{""id"": 30, ""name"": ""Center""}",4.2,3.07,1,0.022,False,True
+3955,Velimir,Perasovic,KBA,Kosner Baskonia Vitoria-Gasteiz,HC,"{""id"": 31, ""name"": ""Head Coach""}",4.2,-6.43,1,0.016,False,True
+3961,Oded,Kattash,MTA,Maccabi Rapyd Tel Aviv,HC,"{""id"": 31, ""name"": ""Head Coach""}",4.2,-3.93,1,0.049,False,True
+3974,Anton,Gavel,BAY,FC Bayern Munich,HC,"{""id"": 31, ""name"": ""Head Coach""}",4.2,-2.86,1,0.048,False,True
+7230,Awudu,Abass,VIR,Virtus Bologna,F,"{""id"": 29, ""name"": ""Forward""}",4.2,3.3,1,0.004,False,True
+3976,Arijan,Lakic,PAR,Partizan Mozzart Bet Belgrade,F,"{""id"": 29, ""name"": ""Forward""}",4.1,1.65,1,0.165,False,False
+3977,Sergio,Llull,RMB,Real Madrid,G,"{""id"": 28, ""name"": ""Guard""}",4.1,5.75,1,0.068,False,True
+3985,David,Lighty,ASV,LDLC ASVEL Villeurbanne,F,"{""id"": 29, ""name"": ""Forward""}",4.1,4.23,1,0.025,False,True
+4005,Edwin,Jackson,ASV,LDLC ASVEL Villeurbanne,F,"{""id"": 29, ""name"": ""Forward""}",4.1,8.25,1,0.083,False,True
+4008,Metecan,Birsen,BJK,Besiktas Fuzul Istanbul,F,"{""id"": 29, ""name"": ""Forward""}",4.1,3.03,1,0.024,False,False
+4012,Giampaolo,Ricci,MIL,Armani Olimpia Milan,F,"{""id"": 29, ""name"": ""Forward""}",4.1,2.18,1,0.065,False,False
+4061,Eleftherios,Mantzoukas,PAO,Panathinaikos AKTOR Athens,F,"{""id"": 29, ""name"": ""Forward""}",4.1,7.15,1,0.041,False,True
+4156,Jeremy,Morgan,PBB,Paris Basketball,F,"{""id"": 29, ""name"": ""Forward""}",4.1,1.94,1,0.01,False,True
+4242,Davide,Casarin,VIR,Virtus Bologna,G,"{""id"": 28, ""name"": ""Guard""}",4.1,2.2,0,0.002,True,False
+7231,Brice,Dessert,EFS,Anadolu Efes Istanbul,C,"{""id"": 30, ""name"": ""Center""}",4.1,0.0,1,0.009,False,True
+3830,Deividas,Sirvydis,ZAL,Zalgiris Kaunas,G,"{""id"": 28, ""name"": ""Guard""}",4.0,3.67,1,0.025,False,True
+3867,Kostas,Papanikolaou,OLY,Olympiacos Piraeus,F,"{""id"": 29, ""name"": ""Forward""}",4.0,3.82,1,0.135,False,True
+3962,Mario,Nakic,PAR,Partizan Mozzart Bet Belgrade,F,"{""id"": 29, ""name"": ""Forward""}",4.0,0.53,1,0.013,False,True
+3972,Justus,Hollatz,BAY,FC Bayern Munich,G,"{""id"": 28, ""name"": ""Guard""}",4.0,0.52,1,0.008,False,True
+3984,Sertac,Sanli,FBT,Fenerbahce Tarfin Istanbul,C,"{""id"": 30, ""name"": ""Center""}",4.0,1.3,1,0.126,False,True
+3986,Niels,Giffey,BAY,FC Bayern Munich,F,"{""id"": 29, ""name"": ""Forward""}",4.0,1.02,1,0.023,False,True
+3988,John,Dibartolomeo,MTA,Maccabi Rapyd Tel Aviv,G,"{""id"": 28, ""name"": ""Guard""}",4.0,1.48,1,0.016,False,True
+3997,Stefano,Tonut,MIL,Armani Olimpia Milan,G,"{""id"": 28, ""name"": ""Guard""}",4.0,2.2,1,0.008,False,True
+3998,Dovydas,Giedraitis,ZAL,Zalgiris Kaunas,G,"{""id"": 28, ""name"": ""Guard""}",4.0,-0.6,1,0.011,False,True
+4000,Melih,Mahmutoglu,FBT,Fenerbahce Tarfin Istanbul,G,"{""id"": 28, ""name"": ""Guard""}",4.0,4.4,1,0.022,False,True
+4007,Erkan,Yilmaz,EFS,Anadolu Efes Istanbul,F,"{""id"": 29, ""name"": ""Forward""}",4.0,2.33,1,0.018,False,True
+4013,Diego,Flaccadori,MIL,Armani Olimpia Milan,G,"{""id"": 28, ""name"": ""Guard""}",4.0,-1.0,1,0.01,False,True
+4014,Tony,Parker,ASV,LDLC ASVEL Villeurbanne,HC,"{""id"": 31, ""name"": ""Head Coach""}",4.0,-4.29,1,0.019,False,True
+4016,Nicola,Akele,MIL,Armani Olimpia Milan,F,"{""id"": 29, ""name"": ""Forward""}",4.0,0.0,1,0.021,False,True
+4019,Panagiotis,Kalaitzakis,PAO,Panathinaikos AKTOR Athens,G,"{""id"": 28, ""name"": ""Guard""}",4.0,1.86,1,0.07,False,True
+4026,Burakcan,Yildizli,EFS,Anadolu Efes Istanbul,F,"{""id"": 29, ""name"": ""Forward""}",4.0,0.0,1,0.009,False,True
+4038,Dimitris,Moraitis,PAO,Panathinaikos AKTOR Athens,G,"{""id"": 28, ""name"": ""Guard""}",4.0,0.0,1,0.003,False,True
+4088,Berk,Ugurlu,BJK,Besiktas Fuzul Istanbul,G,"{""id"": 28, ""name"": ""Guard""}",4.0,1.89,1,0.009,False,True
+4165,Tomer,Ginat,HTA,Hapoel IBI Tel Aviv,F,"{""id"": 29, ""name"": ""Forward""}",4.0,1.5,1,0.014,False,True
+4174,Guy,Palatin,HTA,Hapoel IBI Tel Aviv,G,"{""id"": 28, ""name"": ""Guard""}",4.0,0.0,1,0.004,False,True
+4175,Oz,Blayzer,HTA,Hapoel IBI Tel Aviv,F,"{""id"": 29, ""name"": ""Forward""}",4.0,0.0,1,0.005,False,True
+4378,William,Rayman,MTA,Maccabi Rapyd Tel Aviv,F,"{""id"": 29, ""name"": ""Forward""}",4.0,0.9,1,0.015,False,True
+4551,Bar,Timor,HTA,Hapoel IBI Tel Aviv,G,"{""id"": 28, ""name"": ""Guard""}",4.0,0.0,1,0.003,False,True
+4698,Onuralp,Bitim,FBT,Fenerbahce Tarfin Istanbul,F,"{""id"": 29, ""name"": ""Forward""}",4.0,0.0,1,0.005,False,True
+7216,Davis,Bertans,DUB,Dubai Basketball,F,"{""id"": 29, ""name"": ""Forward""}",4.0,2.54,0,0.019,True,False
+7228,Klemen,Prepelic,DUB,Dubai Basketball,G,"{""id"": 28, ""name"": ""Guard""}",4.0,0.0,1,0.009,False,True
+7241,Gur,Lavi,MTA,Maccabi Rapyd Tel Aviv,F,"{""id"": 29, ""name"": ""Forward""}",4.0,5.5,1,0.003,False,True
+7245,David,Mutaf,EFS,Anadolu Efes Istanbul,G,"{""id"": 28, ""name"": ""Guard""}",4.0,0.0,1,0.006,False,True
+7246,Stefan,Miljenovic,CZV,Crvena Zvezda Meridianbet Belgrade,G,"{""id"": 28, ""name"": ""Guard""}",4.0,0.07,0,0.017,True,False
+7248,Nemanja,Dangubic,DUB,Dubai Basketball,F,"{""id"": 29, ""name"": ""Forward""}",4.0,2.72,1,0.049,False,True
+7250,Ioannis,Kouzeloglou,PAO,Panathinaikos AKTOR Athens,F,"{""id"": 29, ""name"": ""Forward""}",4.0,0.0,1,0.014,False,True
+7254,Itay,Segev,HTA,Hapoel IBI Tel Aviv,C,"{""id"": 30, ""name"": ""Center""}",4.0,0.0,1,0.014,False,True
+7255,Omiros,Netzipoglou,OLY,Olympiacos Piraeus,G,"{""id"": 28, ""name"": ""Guard""}",4.0,2.23,1,0.019,False,True
+7347,George,Papas,OLY,Olympiacos Piraeus,G,"{""id"": 28, ""name"": ""Guard""}",4.0,0.0,1,0.002,False,True
+8623,Kosta,Kondic,DUB,Dubai Basketball,G,"{""id"": 28, ""name"": ""Guard""}",4.0,2.4,1,0.014,False,True
+8677,Pedro,Souza,KBA,Kosner Baskonia Vitoria-Gasteiz,F,"{""id"": 29, ""name"": ""Forward""}",4.0,0.0,1,0.006,False,True
+8681,Aleksej,Nedeljkovic,CZV,Crvena Zvezda Meridianbet Belgrade,F,"{""id"": 29, ""name"": ""Forward""}",4.0,0.0,1,0.008,False,True
+8769,Uros,Danilovic,PAR,Partizan Mozzart Bet Belgrade,F,"{""id"": 29, ""name"": ""Forward""}",4.0,0.0,1,0.014,False,True
+8770,Ruzgar,Fenemen,EFS,Anadolu Efes Istanbul,G,"{""id"": 28, ""name"": ""Guard""}",4.0,0.0,1,0.003,False,True
+8830,Francesco,Ferrari,VIR,Virtus Bologna,F,"{""id"": 29, ""name"": ""Forward""}",4.0,0.18,1,0.011,False,True
+9006,Caspar,Vossenberg,BAY,FC Bayern Munich,G,"{""id"": 28, ""name"": ""Guard""}",4.0,0.0,1,0.002,False,True
+9061,Matteo,Baiocchi,VIR,Virtus Bologna,G,"{""id"": 28, ""name"": ""Guard""}",4.0,0.0,1,0.005,False,True
+9062,Kilian,Fischer,BAY,FC Bayern Munich,F,"{""id"": 29, ""name"": ""Forward""}",4.0,0.0,1,0.026,False,True
+9063,Amit,Ebo,MTA,Maccabi Rapyd Tel Aviv,G,"{""id"": 28, ""name"": ""Guard""}",4.0,0.0,1,0.001,False,True
+11495,Nikola,Djurisic,CZV,Crvena Zvezda Meridianbet Belgrade,G,"{""id"": 28, ""name"": ""Guard""}",4.0,3.08,1,0.028,False,True
+11496,Andrej,Bjelic,CZV,Crvena Zvezda Meridianbet Belgrade,G,"{""id"": 28, ""name"": ""Guard""}",4.0,0.0,1,0.01,False,True
+11524,Nikolaos,Plotas,OLY,Olympiacos Piraeus,G,"{""id"": 28, ""name"": ""Guard""}",4.0,0.63,1,0.003,False,True
+11533,Uros,Mijailovic,PAR,Partizan Mozzart Bet Belgrade,F,"{""id"": 29, ""name"": ""Forward""}",4.0,0.0,1,0.046,False,True
+11540,Mario,Saint-supery,VBC,Valencia Basket,G,"{""id"": 28, ""name"": ""Guard""}",4.0,2.43,1,0.068,False,False
+11542,Lucas,Mari,VBC,Valencia Basket,G,"{""id"": 28, ""name"": ""Guard""}",4.0,0.0,1,0.003,False,True
+11548,Tommaso,Baldasso,VIR,Virtus Bologna,G,"{""id"": 28, ""name"": ""Guard""}",4.0,3.05,1,0.012,False,True
+12465,Darius,Karutasu,EFS,Anadolu Efes Istanbul,F,"{""id"": 29, ""name"": ""Forward""}",4.0,0.0,1,0.02,False,True
+12466,Yagiz,Aksu,BJK,Besiktas Fuzul Istanbul,G,"{""id"": 28, ""name"": ""Guard""}",4.0,0.0,1,0.003,False,True
+12467,Andrija,Susic,BAY,FC Bayern Munich,G,"{""id"": 28, ""name"": ""Guard""}",4.0,0.0,1,0.005,False,True
+12468,Niko,Jerkic,BAY,FC Bayern Munich,G,"{""id"": 28, ""name"": ""Guard""}",4.0,0.0,1,0.007,False,True
+12469,Thierry Henry,Alves de Souza,KBA,Kosner Baskonia Vitoria-Gasteiz,C,"{""id"": 30, ""name"": ""Center""}",4.0,0.0,1,0.014,False,True
+12470,Georgios,Bourneles,OLY,Olympiacos Piraeus,G,"{""id"": 28, ""name"": ""Guard""}",4.0,0.0,1,0.015,False,True
+12471,Iason,Varvaritis,PAO,Panathinaikos AKTOR Athens,G,"{""id"": 28, ""name"": ""Guard""}",4.0,0.0,1,0.013,False,True
+12517,Abdu,Kone,BAR,FC Barcelona,C,"{""id"": 30, ""name"": ""Center""}",4.0,0.0,1,0.039,False,True
+13965,Achille,Lonati,VIR,Virtus Bologna,G,"{""id"": 28, ""name"": ""Guard""}",4.0,0.0,1,0.0,False,True

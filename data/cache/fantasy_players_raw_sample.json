@@ -1,0 +1,107 @@
+[
+ {
+  "id": 3766,
+  "first_name": "Sasha",
+  "last_name": "Vezenkov",
+  "quotation": 19.9,
+  "jersey": "14",
+  "face_path": null,
+  "avg_pts": 25.12,
+  "is_on_fire": false,
+  "popularity": 0.509,
+  "position": {
+   "id": 29,
+   "name": "Forward"
+  },
+  "team": {
+   "id": 149,
+   "name": "Olympiacos Piraeus",
+   "abbreviation": "OLY",
+   "position": "away"
+  },
+  "opponent": {
+   "id": 151,
+   "name": "Panathinaikos AKTOR Athens",
+   "abbreviation": "PAO"
+  },
+  "round": {
+   "id": 2559,
+   "number": 2
+  },
+  "is_injured": false,
+  "probability_of_playing": 1,
+  "fantasy_team": null,
+  "started_from_bench": false,
+  "label": "opponent"
+ },
+ {
+  "id": 3903,
+  "first_name": "Elijah",
+  "last_name": "Bryant",
+  "quotation": 17.4,
+  "jersey": "3",
+  "face_path": null,
+  "avg_pts": 21.42,
+  "is_on_fire": false,
+  "popularity": 0.074,
+  "position": {
+   "id": 28,
+   "name": "Guard"
+  },
+  "team": {
+   "id": 165,
+   "name": "Hapoel IBI Tel Aviv",
+   "abbreviation": "HTA",
+   "position": "home"
+  },
+  "opponent": {
+   "id": 139,
+   "name": "LDLC ASVEL Villeurbanne",
+   "abbreviation": "ASV"
+  },
+  "round": {
+   "id": 2558,
+   "number": 1
+  },
+  "is_injured": false,
+  "probability_of_playing": 1,
+  "fantasy_team": null,
+  "started_from_bench": true,
+  "label": "opponent"
+ },
+ {
+  "id": 3795,
+  "first_name": "TJ",
+  "last_name": "Shorts",
+  "quotation": 17.2,
+  "jersey": "0",
+  "face_path": null,
+  "avg_pts": 21.34,
+  "is_on_fire": true,
+  "popularity": 0.174,
+  "position": {
+   "id": 28,
+   "name": "Guard"
+  },
+  "team": {
+   "id": 174,
+   "name": "Valencia Basket",
+   "abbreviation": "VBC",
+   "position": "home"
+  },
+  "opponent": {
+   "id": 144,
+   "name": "Crvena Zvezda Meridianbet Belgrade",
+   "abbreviation": "CZV"
+  },
+  "round": {
+   "id": 2558,
+   "number": 1
+  },
+  "is_injured": false,
+  "probability_of_playing": 1,
+  "fantasy_team": null,
+  "started_from_bench": false,
+  "label": "opponent"
+ }
+]

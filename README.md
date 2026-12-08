@@ -27,7 +27,7 @@ Useful options for `build`:
 
 | option | meaning |
 |---|---|
-| `--budget 103.4` | your total buying power (bank + value of current roster) |
+| `--budget 100` | your total buying power (bank + value of current roster) |
 | `--current "Name1,Name2,..."` | your current 11 -> enforces the 4-trade limit (lifted after R6/13/18/23/28/34) |
 | `--lock "Vezenkov"` / `--exclude "Name"` | force / forbid players (substring match) |
 | `--credits prices.csv` | use a hand-made price list instead of the API |
